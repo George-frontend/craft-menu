@@ -1,1 +1,57 @@
 @import "tailwindcss";
+
+@theme {
+  /* Font (supports Cyrillic) */
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+
+  /* Primary color: blue */
+  --color-primary: #2563eb;        /* blue-600 */
+  --color-primary-hover: #1d4ed8;  /* blue-700 */
+  --color-primary-soft: #dbeafe;   /* blue-100, background for active items and badges */
+  --color-on-primary: #ffffff;     /* text on top of the primary color */
+
+  /* Surfaces */
+  --color-surface: #ffffff;        /* main background */
+  --color-surface-muted: #f8fafc;  /* slate-50, section background */
+  --color-border: #e2e8f0;         /* slate-200 */
+
+  /* Text */
+  --color-text: #0a0a0a;           /* black */
+  --color-text-muted: #525252;     /* neutral gray, ~7:1 contrast on white */
+
+  /* Statuses */
+  --color-success: #15803d;        /* green-700 */
+  --color-success-soft: #dcfce7;
+  --color-danger: #dc2626;         /* red-600 */
+  --color-danger-soft: #fee2e2;
+  --color-warning: #b45309;        /* amber-700 */
+  --color-warning-soft: #fef3c7;
+
+  /* Radius: buttons and inputs = md, cards and modals = lg */
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  /* Shadows: shadow-card for cards, shadow-modal for modals */
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.08), 0 1px 2px -1px rgb(0 0 0 / 0.08);
+  --shadow-modal: 0 20px 25px -5px rgb(0 0 0 / 0.15), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Tailwind v4 defaults borders to currentColor, so we point them back to the token */
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-border);
+  }
+}
