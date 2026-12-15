@@ -1,6 +1,6 @@
 export const Footer = () => {
 
     return (
-        <footer>© Craft Menu</footer>
+        <footer className="sticky text-center w-full p-3">© Craft Menu</footer>
     )
 }
