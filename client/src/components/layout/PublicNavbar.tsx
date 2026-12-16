@@ -1,12 +1,13 @@
+import { Link } from "react-router-dom";
 export const PublicNavbar = () => {
   return (
-    <nav>
-      <h2>Logo Carft Menu</h2>
+    <nav className="flex flex-row items-center border-b border-border p-4 justify-between bg-surface-muted">
+      <span>Carft Menu</span>
 
-      <div>
-        <a href="/sign-in">Sign In</a>
+      <div className="flex flex-row gap-4">
+        <Link to="/sign-in">Sign In</Link>
 
-        <a href="/sign-up">Sign Up</a>
+        <Link to="/sign-up">Sign Up</Link>
       </div>
     </nav>
   );

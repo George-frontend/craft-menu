@@ -1,39 +1,46 @@
+
 @import "tailwindcss";
 
 @theme {
-  /* Font (supports Cyrillic) */
+  /* Font */
   --font-sans: "Inter Variable", system-ui, sans-serif;
 
-  /* Primary color: blue */
-  --color-primary: #2563eb;        /* blue-600 */
-  --color-primary-hover: #1d4ed8;  /* blue-700 */
-  --color-primary-soft: #dbeafe;   /* blue-100, background for active items and badges */
-  --color-on-primary: #ffffff;     /* text on top of the primary color */
+  /* Primary - Terracotta */
+  --color-primary: #C2410C;
+  --color-primary-hover: #9A3412;
+  --color-primary-soft: #FDEEDF;
+  --color-on-primary: #FFFFFF;
 
   /* Surfaces */
-  --color-surface: #ffffff;        /* main background */
-  --color-surface-muted: #f8fafc;  /* slate-50, section background */
-  --color-border: #e2e8f0;         /* slate-200 */
+  --color-surface: #FFFBF5;
+  --color-surface-muted: #F7F1E8;
+  --color-surface-card: #FFFFFF;
+  --color-border: #EADFD2;
 
   /* Text */
-  --color-text: #0a0a0a;           /* black */
-  --color-text-muted: #525252;     /* neutral gray, ~7:1 contrast on white */
+  --color-text: #2A2118;
+  --color-text-muted: #6B5E50;
 
   /* Statuses */
-  --color-success: #15803d;        /* green-700 */
-  --color-success-soft: #dcfce7;
-  --color-danger: #dc2626;         /* red-600 */
-  --color-danger-soft: #fee2e2;
-  --color-warning: #b45309;        /* amber-700 */
-  --color-warning-soft: #fef3c7;
+  --color-success: #15803D;
+  --color-success-soft: #DCFCE7;
 
-  /* Radius: buttons and inputs = md, cards and modals = lg */
+  --color-danger: #DC2626;
+  --color-danger-soft: #FEE2E2;
+
+  --color-warning: #B45309;
+  --color-warning-soft: #FEF3C7;
+
+  /* Radius */
   --radius-md: 0.5rem;
   --radius-lg: 0.75rem;
 
-  /* Shadows: shadow-card for cards, shadow-modal for modals */
-  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.08), 0 1px 2px -1px rgb(0 0 0 / 0.08);
-  --shadow-modal: 0 20px 25px -5px rgb(0 0 0 / 0.15), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  /* Shadows */
+  --shadow-card: 0 1px 3px 0 rgb(42 33 24 / 0.06),
+                 0 1px 2px -1px rgb(42 33 24 / 0.06);
+
+  --shadow-modal: 0 20px 25px -5px rgb(42 33 24 / 0.12),
+                  0 8px 10px -6px rgb(42 33 24 / 0.08);
 }
 
 @layer base {
@@ -48,7 +55,6 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Tailwind v4 defaults borders to currentColor, so we point them back to the token */
   *,
   ::before,
   ::after {
