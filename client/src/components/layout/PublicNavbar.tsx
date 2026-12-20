@@ -1,14 +1,19 @@
 import { Link } from "react-router-dom";
+import logo from "../../assets/icons/cm-logo.svg";
+
 export const PublicNavbar = () => {
   return (
-    <nav className="flex flex-row items-center border-b border-border p-4 justify-between bg-surface-muted">
-      <span>Carft Menu</span>
+    <header>
+      <nav aria-label="Main">
+        <Link to="/">
+          <img src={logo} alt="Craft Menu" />
+        </Link>
 
-      <div className="flex flex-row gap-4">
-        <Link to="/sign-in">Sign In</Link>
-
-        <Link to="/sign-up">Sign Up</Link>
-      </div>
-    </nav>
+        <div>
+          <Link to="/sign-in">Sign In</Link>
+          <Link to="/sign-up">Sign Up</Link>
+        </div>
+      </nav>
+    </header>
   );
 };

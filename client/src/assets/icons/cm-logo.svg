@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">CM logo</title>
+  <desc id="desc">White CM monogram with an orange underline on a dark rounded-square background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20272e"/>
+      <stop offset="1" stop-color="#11171d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff861f"/>
+      <stop offset="1" stop-color="#ff922b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark app tile -->
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#bg)"/>
+
+  <!-- C -->
+  <path d="M 219 166
+           C 196 143 167 131 137 131
+           C 73 131 29 177 29 239
+           C 29 301 73 347 137 347
+           C 168 347 197 335 220 312"
+        transform="translate(0 0)"
+        fill="none" stroke="#fff" stroke-width="43"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- M -->
+  <path d="M 265 325 V 151 L 350 247 L 435 151 V 325"
+        fill="none" stroke="#fff" stroke-width="43"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Orange underline -->
+  <rect x="82" y="371" width="348" height="33" rx="16.5" fill="url(#accent)"/>
+</svg>
