@@ -1,11 +1,6 @@
 import { Pencil, QrCode, Languages, ShieldAlert } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
-
-type Feature = {
-  icon: LucideIcon;
-  title: string;
-  text: string;
-};
+import { FeatureCard } from "../ui/FeatureCard";
+import type { Feature } from "../ui/FeatureCard";
 
 const features: Feature[] = [
   {
@@ -32,17 +27,15 @@ const features: Feature[] = [
 
 export const Features = () => {
   return (
-    <section id="features">
-      <div>
-        <h2>Everything you need</h2>
+    <section id="features" className="py-12 bg-surface-muted">
+      <div className="max-w-7xl mx-auto px-4 flex flex-col gap-4">
+        <h2 className="text-center font-bold text-3xl"><span className="text-primary">What you </span>get ?</h2>
+        
+        <p className="text-center text-sm text-text-muted">Everything you need to create, manage and grow your restaurant menu</p>
 
-        <ul>
+        <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {features.map(({ icon: Icon, title, text }) => (
-            <li key={title}>
-              <Icon aria-hidden="true" />
-              <h3>{title}</h3>
-              <p>{text}</p>
-            </li>
+            <FeatureCard key={title} icon={Icon} title={title} text={text} />
           ))}
         </ul>
       </div>
